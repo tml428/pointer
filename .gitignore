@@ -1,4 +1,10 @@
 .env
 .env.local
 .env.*.local
+.idea/logs/
+airflow_logs/
+venv/
 .idea/
+logs/
+__pycache__/
+*.pyc
